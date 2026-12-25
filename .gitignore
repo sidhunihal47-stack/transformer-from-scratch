@@ -1,0 +1,5 @@
+__pycache__/
+.vscode/
+Helsinki-NLP*/
+opus_books_weights/
+runs/
